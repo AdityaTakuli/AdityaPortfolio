@@ -895,6 +895,14 @@
   letter-spacing: 0.06em;
   color: var(--fg-soft);
 }
+.contact-phone a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+.contact-phone a:hover,
+.contact-phone a:focus-visible { color: var(--fg); }
+.contact-phone-via { opacity: 0.6; }
 
 .socials {
   grid-column: 8 / span 3;
